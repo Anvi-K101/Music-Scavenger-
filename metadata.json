@@ -1,0 +1,7 @@
+{
+  "name": "SonicPulse - AI Music Discovery",
+  "description": "A cutting-edge music discovery platform featuring 3D visualizations, Gemini-powered intelligence, and immersive audio analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
